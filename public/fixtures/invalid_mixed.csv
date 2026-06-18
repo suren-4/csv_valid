@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,amount,product_name,sku,quantity,unit_price,payment_mode,payment_date,transaction_id,phone_number,email
+ORD001,99-99-9999,CUST100,,Widget A,SKU@01,0,abc,crypto,bad-date,TXN001,12345,not-an-email
+ORD001,2024-01-15,CUST101,1500.00,Widget B,SKU002,2,750.00,card,2024-01-15,TXN002,9876543210,valid@email.com
+ORD003,2024-02-01,CUST102,-100,Product C,SKU003,1,100.00,cod,2024-02-01,TXN003,8765432109,

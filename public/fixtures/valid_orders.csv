@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,amount,product_name,sku,quantity,unit_price,payment_mode,payment_date,transaction_id,phone_number,email
+ORD001,2024-01-15,CUST100,1500.00,Widget A,SKU001,2,750.00,card,2024-01-15,TXN001,9876543210,test@example.com
+ORD002,15/02/2024,CUST101,2500.50,Gadget B,SKU002,1,2500.50,upi,15/02/2024,TXN002,8765432109,buyer@test.com
+ORD003,03-15-2024,CUST102,999.99,Tool C,SKU003,3,333.33,cash,03-15-2024,TXN003,7654321098,
+ORD004,2024-04-20T14:30:00,CUST103,450.00,Part D,SKU004,1,450.00,netbanking,2024-04-20,TXN004,6543210987,user@mail.com
+ORD005,2024-05-10,CUST104,120.00,Item E,SKU005,4,30.00,wallet,2024-05-10,TXN005,9432109876,shop@example.com

@@ -1,0 +1,4 @@
+order_id,order_date,customer_id,amount,product_name,sku,quantity,unit_price,payment_mode,payment_date,transaction_id,phone_number,email
+ORD-PH1,2024-06-01,CUST300,500.00,Phone Test A,SKU200,1,500.00,card,2024-06-01,TXN-PH1,+91 9876543210,phone@test.com
+ORD-PH2,2024-06-02,CUST301,750.00,Phone Test B,SKU201,1,750.00,upi,2024-06-02,TXN-PH2,919876543210,ok@test.com
+ORD-PH3,2024-06-03,CUST302,200.00,Phone Test C,SKU202,2,100.00,cod,2024-06-03,TXN-PH3,invalid-phone,bad@test.com
